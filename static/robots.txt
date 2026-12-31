@@ -1,0 +1,4 @@
+# Guzi republishes Andreas Guder's Etymographien with attribution. Keep crawlers
+# out so this mirror does not compete with the original in search results.
+User-agent: *
+Disallow: /

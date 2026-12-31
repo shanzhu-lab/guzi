@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+.venv/
+*.py[cod]
+
+# Node / SvelteKit (added ahead of T3)
+node_modules/
+/build
+/.svelte-kit
+/dist
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+
+# Layout harness: bundles, logs, contact sheets
+/scripts/layout/out/
+
+# The datasets flake.nix cuts from the builds of the data repositories, which the dev shell copies in
+/data/characters.json
+/data/characters.d.ts
+/data/signifika.json
+/data/signifika.d.ts
+/data/strokes.json
+/data/hsk.json
+/data/handedict.json
+/data/handedict-zeichen.json
+/data/credits/
+
+# The Commons API answers scripts/historical.py caches between runs
+/data/source/commons-historical.json
+/static/historical/*.part
+
+# OpenRouter API keys
+.env
+
+# Local leftovers of the pipelines that moved to chars-guder and dict-handedict: their sources,
+# the merged reading and the logs of the reading pass. Delete them, and then these lines.
+/data/source/handedict.u8
+/data/source/wordfreq.json
+/data/source/babelstone-ids.txt
+/data/source/makemeahanzi/
+/data/components/
+/scripts/components/
+
+# PDFs rendered for review
+*.pdf
+
+# direnv cache
+.direnv/
+
+# Agent files, kept out of the repository
+CLAUDE.md
+.claude/
+PLAN*.md

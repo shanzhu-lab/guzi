@@ -1,0 +1,14 @@
+{
+	// The harness runs in Node and is bundled by rolldown: this is for `npm run check:layout` only.
+	"compilerOptions": {
+		"noEmit": true,
+		"strict": true,
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"skipLibCheck": true,
+		"types": ["node"]
+	},
+	"include": ["*.ts"]
+}

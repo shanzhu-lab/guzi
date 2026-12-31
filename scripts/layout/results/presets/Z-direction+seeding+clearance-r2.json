@@ -1,0 +1,99 @@
+{
+	"params": {
+		"springs": [
+			{
+				"distance": 62.65873599276491,
+				"strength": 0.7637689607115459
+			},
+			{
+				"distance": 68.52065660991092,
+				"strength": 0.7138845000261169
+			},
+			{
+				"distance": 80.8829761329139,
+				"strength": 0.550195249596386
+			},
+			{
+				"distance": 111.61003824489516,
+				"strength": 0.49545753434493395
+			},
+			{
+				"distance": 118.83289047671656,
+				"strength": 0.28254514103393136
+			}
+		],
+		"leg": {
+			"distance": 180,
+			"strength": null
+		},
+		"hub": 0.43125396711290465,
+		"charge": {
+			"strength": -520.4506538019627,
+			"distanceMax": 1304.5080953845602
+		},
+		"collide": 24.038664165642363,
+		"centre": {
+			"x": 0.004570645804661313,
+			"y": 0.05047092864902422,
+			"aspect": 1.0476908013205315
+		},
+		"ring": {
+			"strength": 0.04478299084743959,
+			"room": 65.48220540864466,
+			"least": 60,
+			"stretch": 0.293824951785029,
+			"flatten": 0.6
+		},
+		"fan": {
+			"radius": 90,
+			"angle": 1.5
+		},
+		"ticks": 410,
+		"heat": {
+			"first": 0.9198717627281283,
+			"later": 0.5,
+			"prune": 1
+		},
+		"ladder": 0,
+		"direction": 0.9069078197064435,
+		"clearance": {
+			"strength": 3,
+			"margin": 23.52992900259789,
+			"from": 92
+		},
+		"seedLadders": true
+	},
+	"objective": 1.9191003451268325,
+	"J": 1.9191003451268325,
+	"run": "refine direction+seeding+clearance, restart 2, 2322 evaluations on 400 graphs",
+	"described": {
+		"collide": 24.039,
+		"d1/collision": 1.303,
+		"s1": 0.764,
+		"δ2": 0.094,
+		"ρ2": 0.935,
+		"δ3": 0.18,
+		"ρ3": 0.771,
+		"δ4": 0.38,
+		"ρ4": 0.901,
+		"δ5": 0.065,
+		"ρ5": 0.57,
+		"hub": 0.431,
+		"charge": 520.451,
+		"distanceMax": 1304.508,
+		"centre.x": 0.005,
+		"centre.y": 0.05,
+		"centre.aspect": 1.048,
+		"ring.strength": 0.045,
+		"ring.room": 65.482,
+		"ring.least": 60,
+		"ring.stretch": 0.294,
+		"ring.flatten": 0.6,
+		"ticks": 410,
+		"heat.first": 0.92,
+		"direction": 0.907,
+		"clearance": 3,
+		"clearance.margin": 23.53,
+		"clearance.from": 0.224
+	}
+}

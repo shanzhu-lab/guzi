@@ -1,0 +1,99 @@
+{
+	"params": {
+		"springs": [
+			{
+				"distance": 63.957045833315846,
+				"strength": 0.16809410886880483
+			},
+			{
+				"distance": 63.957045833315846,
+				"strength": 0.14784414745790747
+			},
+			{
+				"distance": 63.957045833315846,
+				"strength": 0.0872160908150294
+			},
+			{
+				"distance": 102.8718725158805,
+				"strength": 0.05178553812592
+			},
+			{
+				"distance": 177.7207997175463,
+				"strength": 0.03191829507071289
+			}
+		],
+		"leg": {
+			"distance": 180,
+			"strength": null
+		},
+		"hub": 0.051847094888797324,
+		"charge": {
+			"strength": -107.96181969387918,
+			"distanceMax": "Infinity"
+		},
+		"collide": 24,
+		"centre": {
+			"x": 0.005490602217771611,
+			"y": 0.024916804539821827,
+			"aspect": 0.6976066409016575
+		},
+		"ring": {
+			"strength": 0.0689367100422191,
+			"room": 58.0500645082984,
+			"least": 120.08689329929959,
+			"stretch": 0.054097195124892646,
+			"flatten": 0.6
+		},
+		"fan": {
+			"radius": 90,
+			"angle": 1.5
+		},
+		"ticks": 330,
+		"heat": {
+			"first": 1,
+			"later": 0.5,
+			"prune": 1
+		},
+		"ladder": 0,
+		"direction": 1.4958826938080934,
+		"clearance": {
+			"strength": 2.9968068529061216,
+			"margin": 15.81088367233846,
+			"from": 72
+		},
+		"seedLadders": true
+	},
+	"objective": 2.0131723218783333,
+	"J": 2.0131723218783333,
+	"run": "refine direction+seeding+clearance, restart 1, 2002 evaluations on 400 graphs",
+	"described": {
+		"collide": 24,
+		"d1/collision": 1.332,
+		"s1": 0.168,
+		"δ2": 0,
+		"ρ2": 0.88,
+		"δ3": 0,
+		"ρ3": 0.59,
+		"δ4": 0.608,
+		"ρ4": 0.594,
+		"δ5": 0.728,
+		"ρ5": 0.616,
+		"hub": 0.052,
+		"charge": 107.962,
+		"distanceMax": 2000,
+		"centre.x": 0.005,
+		"centre.y": 0.025,
+		"centre.aspect": 0.698,
+		"ring.strength": 0.069,
+		"ring.room": 58.05,
+		"ring.least": 120.087,
+		"ring.stretch": 0.054,
+		"ring.flatten": 0.6,
+		"ticks": 330,
+		"heat.first": 1,
+		"direction": 1.496,
+		"clearance": 2.997,
+		"clearance.margin": 15.811,
+		"clearance.from": 0.218
+	}
+}

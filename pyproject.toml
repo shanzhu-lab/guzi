@@ -1,0 +1,23 @@
+[project]
+name = "guzi"
+version = "0.0.0"
+description = "The Python scripts of Guzi: the historical forms and the icons"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "prek>=0.5.10",
+    "ruff>=0.17.1",
+    "ty>=0.0.90",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+src = ["scripts"]
+
+[tool.ruff.lint]
+# ruff's default, plus the import and statement rules of its former default
+extend-select = ["E4", "E7", "E9"]

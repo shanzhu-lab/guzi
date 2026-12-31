@@ -1,0 +1,3 @@
+Z-direction+seeding+clearance-r1     objective 2.0132  J 2.0132
+Z-direction+seeding+clearance-r2     objective 1.9191  J 1.9191
+Z-direction+seeding+clearance-r3     objective 2.1553  J 2.1553

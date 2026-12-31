@@ -1,0 +1,3 @@
+# The index of the historical forms is written on one line. Diff it indented, through the `json` driver
+# that docs/BUILD.md sets up.
+data/*.json diff=json

@@ -1,0 +1,465 @@
+params gen 1/25  best 6.8110  σ 0.141
+params gen 2/25  best 6.4049  σ 0.137
+params gen 3/25  best 6.1539  σ 0.136
+params gen 4/25  best 6.1539  σ 0.134
+params gen 5/25  best 6.0540  σ 0.130
+params gen 6/25  best 6.0540  σ 0.123
+params gen 7/25  best 5.9888  σ 0.118
+params gen 8/25  best 5.9888  σ 0.112
+params gen 9/25  best 5.9888  σ 0.108
+params gen 10/25  best 5.9888  σ 0.107
+params gen 11/25  best 5.8923  σ 0.105
+params gen 12/25  best 5.8837  σ 0.101
+params gen 13/25  best 5.8837  σ 0.098
+params gen 14/25  best 5.8837  σ 0.096
+params gen 15/25  best 5.8545  σ 0.092
+params gen 16/25  best 5.8545  σ 0.088
+params gen 17/25  best 5.8545  σ 0.083
+params gen 18/25  best 5.8545  σ 0.080
+params gen 19/25  best 5.8545  σ 0.076
+params gen 20/25  best 5.8545  σ 0.072
+params gen 21/25  best 5.8545  σ 0.069
+params gen 22/25  best 5.8545  σ 0.068
+params gen 23/25  best 5.8545  σ 0.065
+params gen 24/25  best 5.8545  σ 0.064
+params gen 25/25  best 5.8545  σ 0.065
+seeding gen 1/25  best 5.4681  σ 0.143
+seeding gen 2/25  best 5.2012  σ 0.141
+seeding gen 3/25  best 5.0112  σ 0.140
+seeding gen 4/25  best 5.0112  σ 0.129
+seeding gen 5/25  best 5.0112  σ 0.122
+seeding gen 6/25  best 5.0112  σ 0.116
+seeding gen 7/25  best 5.0112  σ 0.112
+seeding gen 8/25  best 5.0112  σ 0.104
+seeding gen 9/25  best 5.0112  σ 0.100
+seeding gen 10/25  best 5.0112  σ 0.100
+seeding gen 11/25  best 5.0112  σ 0.096
+seeding gen 12/25  best 5.0112  σ 0.091
+seeding gen 13/25  best 5.0112  σ 0.086
+seeding gen 14/25  best 5.0112  σ 0.080
+seeding gen 15/25  best 4.9654  σ 0.076
+seeding gen 16/25  best 4.9654  σ 0.072
+seeding gen 17/25  best 4.9654  σ 0.067
+seeding gen 18/25  best 4.9654  σ 0.066
+seeding gen 19/25  best 4.9181  σ 0.065
+seeding gen 20/25  best 4.9181  σ 0.062
+seeding gen 21/25  best 4.8410  σ 0.061
+seeding gen 22/25  best 4.8410  σ 0.060
+seeding gen 23/25  best 4.8240  σ 0.059
+seeding gen 24/25  best 4.8099  σ 0.061
+seeding gen 25/25  best 4.7967  σ 0.059
+ladder gen 1/25  best 5.4728  σ 0.144
+ladder gen 2/25  best 5.3318  σ 0.142
+ladder gen 3/25  best 5.2363  σ 0.142
+ladder gen 4/25  best 5.2051  σ 0.141
+ladder gen 5/25  best 5.1344  σ 0.144
+ladder gen 6/25  best 5.1197  σ 0.143
+ladder gen 7/25  best 5.1197  σ 0.143
+ladder gen 8/25  best 5.1197  σ 0.142
+ladder gen 9/25  best 5.1197  σ 0.139
+ladder gen 10/25  best 5.1197  σ 0.135
+ladder gen 11/25  best 5.1197  σ 0.135
+ladder gen 12/25  best 5.1197  σ 0.136
+ladder gen 13/25  best 5.1197  σ 0.132
+ladder gen 14/25  best 5.1197  σ 0.129
+ladder gen 15/25  best 5.1197  σ 0.125
+ladder gen 16/25  best 5.0713  σ 0.124
+ladder gen 17/25  best 4.9619  σ 0.122
+ladder gen 18/25  best 4.9352  σ 0.116
+ladder gen 19/25  best 4.9352  σ 0.114
+ladder gen 20/25  best 4.9352  σ 0.108
+ladder gen 21/25  best 4.9352  σ 0.101
+ladder gen 22/25  best 4.9352  σ 0.095
+ladder gen 23/25  best 4.9352  σ 0.093
+ladder gen 24/25  best 4.9352  σ 0.089
+ladder gen 25/25  best 4.9352  σ 0.086
+direction gen 1/25  best 5.7359  σ 0.144
+direction gen 2/25  best 5.7359  σ 0.140
+direction gen 3/25  best 5.2470  σ 0.136
+direction gen 4/25  best 5.2470  σ 0.136
+direction gen 5/25  best 5.2470  σ 0.131
+direction gen 6/25  best 5.2470  σ 0.130
+direction gen 7/25  best 5.2470  σ 0.128
+direction gen 8/25  best 5.2470  σ 0.124
+direction gen 9/25  best 5.2470  σ 0.119
+direction gen 10/25  best 5.2470  σ 0.116
+direction gen 11/25  best 5.2470  σ 0.114
+direction gen 12/25  best 5.2470  σ 0.112
+direction gen 13/25  best 5.2470  σ 0.108
+direction gen 14/25  best 5.0855  σ 0.104
+direction gen 15/25  best 5.0855  σ 0.101
+direction gen 16/25  best 5.0855  σ 0.097
+direction gen 17/25  best 5.0855  σ 0.095
+direction gen 18/25  best 5.0855  σ 0.092
+direction gen 19/25  best 5.0855  σ 0.087
+direction gen 20/25  best 5.0855  σ 0.082
+direction gen 21/25  best 5.0855  σ 0.078
+direction gen 22/25  best 5.0855  σ 0.075
+direction gen 23/25  best 5.0855  σ 0.073
+direction gen 24/25  best 5.0855  σ 0.069
+direction gen 25/25  best 5.0855  σ 0.065
+direction+seeding gen 1/25  best 5.2835  σ 0.143
+direction+seeding gen 2/25  best 5.1245  σ 0.139
+direction+seeding gen 3/25  best 5.1157  σ 0.135
+direction+seeding gen 4/25  best 5.1152  σ 0.127
+direction+seeding gen 5/25  best 5.1152  σ 0.121
+direction+seeding gen 6/25  best 5.1152  σ 0.117
+direction+seeding gen 7/25  best 5.1152  σ 0.113
+direction+seeding gen 8/25  best 5.1152  σ 0.108
+direction+seeding gen 9/25  best 5.1152  σ 0.103
+direction+seeding gen 10/25  best 5.1152  σ 0.100
+direction+seeding gen 11/25  best 5.1152  σ 0.096
+direction+seeding gen 12/25  best 5.1152  σ 0.089
+direction+seeding gen 13/25  best 5.1152  σ 0.087
+direction+seeding gen 14/25  best 5.1152  σ 0.082
+direction+seeding gen 15/25  best 5.0033  σ 0.079
+direction+seeding gen 16/25  best 5.0033  σ 0.075
+direction+seeding gen 17/25  best 4.9246  σ 0.071
+direction+seeding gen 18/25  best 4.9246  σ 0.069
+direction+seeding gen 19/25  best 4.9246  σ 0.066
+direction+seeding gen 20/25  best 4.9168  σ 0.063
+direction+seeding gen 21/25  best 4.9168  σ 0.061
+direction+seeding gen 22/25  best 4.8855  σ 0.058
+direction+seeding gen 23/25  best 4.7438  σ 0.055
+direction+seeding gen 24/25  best 4.7438  σ 0.055
+direction+seeding gen 25/25  best 4.7438  σ 0.055
+direction+seeding+clearance gen 1/25  best 4.8992  σ 0.142
+direction+seeding+clearance gen 2/25  best 4.3542  σ 0.136
+direction+seeding+clearance gen 3/25  best 3.9664  σ 0.132
+direction+seeding+clearance gen 4/25  best 3.0989  σ 0.133
+direction+seeding+clearance gen 5/25  best 3.0989  σ 0.134
+direction+seeding+clearance gen 6/25  best 3.0989  σ 0.134
+direction+seeding+clearance gen 7/25  best 2.9225  σ 0.135
+direction+seeding+clearance gen 8/25  best 2.9129  σ 0.135
+direction+seeding+clearance gen 9/25  best 2.7856  σ 0.134
+direction+seeding+clearance gen 10/25  best 2.7100  σ 0.138
+direction+seeding+clearance gen 11/25  best 2.7100  σ 0.139
+direction+seeding+clearance gen 12/25  best 2.7100  σ 0.142
+direction+seeding+clearance gen 13/25  best 2.6775  σ 0.143
+direction+seeding+clearance gen 14/25  best 2.5615  σ 0.144
+direction+seeding+clearance gen 15/25  best 2.5615  σ 0.146
+direction+seeding+clearance gen 16/25  best 2.5615  σ 0.148
+direction+seeding+clearance gen 17/25  best 2.5244  σ 0.145
+direction+seeding+clearance gen 18/25  best 2.5244  σ 0.141
+direction+seeding+clearance gen 19/25  best 2.4649  σ 0.137
+direction+seeding+clearance gen 20/25  best 2.4649  σ 0.131
+direction+seeding+clearance gen 21/25  best 2.4636  σ 0.130
+direction+seeding+clearance gen 22/25  best 2.2977  σ 0.126
+direction+seeding+clearance gen 23/25  best 2.2977  σ 0.121
+direction+seeding+clearance gen 24/25  best 2.2977  σ 0.115
+direction+seeding+clearance gen 25/25  best 2.2977  σ 0.110
+direction+seeding+clearance restart 1 gen 1/150  best 4.6076  σ 0.111
+direction+seeding+clearance restart 1 gen 2/150  best 3.2762  σ 0.112
+direction+seeding+clearance restart 1 gen 3/150  best 3.2762  σ 0.114
+direction+seeding+clearance restart 1 gen 4/150  best 3.2762  σ 0.117
+direction+seeding+clearance restart 1 gen 5/150  best 3.1509  σ 0.120
+direction+seeding+clearance restart 1 gen 6/150  best 3.1467  σ 0.121
+direction+seeding+clearance restart 1 gen 7/150  best 2.7156  σ 0.125
+direction+seeding+clearance restart 1 gen 8/150  best 2.7156  σ 0.133
+direction+seeding+clearance restart 1 gen 9/150  best 2.7156  σ 0.139
+direction+seeding+clearance restart 1 gen 10/150  best 2.7088  σ 0.143
+direction+seeding+clearance restart 1 gen 11/150  best 2.5281  σ 0.145
+direction+seeding+clearance restart 1 gen 12/150  best 2.5281  σ 0.146
+direction+seeding+clearance restart 1 gen 13/150  best 2.4905  σ 0.146
+direction+seeding+clearance restart 1 gen 14/150  best 2.3406  σ 0.147
+direction+seeding+clearance restart 1 gen 15/150  best 2.3406  σ 0.150
+direction+seeding+clearance restart 1 gen 16/150  best 2.3406  σ 0.148
+direction+seeding+clearance restart 1 gen 17/150  best 2.3261  σ 0.147
+direction+seeding+clearance restart 1 gen 18/150  best 2.3261  σ 0.144
+direction+seeding+clearance restart 1 gen 19/150  best 2.3261  σ 0.142
+direction+seeding+clearance restart 1 gen 20/150  best 2.3261  σ 0.138
+direction+seeding+clearance restart 1 gen 21/150  best 2.3261  σ 0.133
+direction+seeding+clearance restart 1 gen 22/150  best 2.2782  σ 0.127
+direction+seeding+clearance restart 1 gen 23/150  best 2.2693  σ 0.124
+direction+seeding+clearance restart 1 gen 24/150  best 2.2129  σ 0.123
+direction+seeding+clearance restart 1 gen 25/150  best 2.2129  σ 0.123
+direction+seeding+clearance restart 1 gen 26/150  best 2.2129  σ 0.120
+direction+seeding+clearance restart 1 gen 27/150  best 2.2129  σ 0.115
+direction+seeding+clearance restart 1 gen 28/150  best 2.2129  σ 0.112
+direction+seeding+clearance restart 1 gen 29/150  best 2.2129  σ 0.109
+direction+seeding+clearance restart 1, 200 graphs gen 1/150  best 2.2542  σ 0.110
+direction+seeding+clearance restart 1, 200 graphs gen 2/150  best 2.2542  σ 0.106
+direction+seeding+clearance restart 1, 200 graphs gen 3/150  best 2.2542  σ 0.101
+direction+seeding+clearance restart 1, 200 graphs gen 4/150  best 2.2523  σ 0.098
+direction+seeding+clearance restart 1, 200 graphs gen 5/150  best 2.2523  σ 0.096
+direction+seeding+clearance restart 1, 200 graphs gen 6/150  best 2.2396  σ 0.095
+direction+seeding+clearance restart 1, 200 graphs gen 7/150  best 2.2396  σ 0.093
+direction+seeding+clearance restart 1, 200 graphs gen 8/150  best 2.2396  σ 0.092
+direction+seeding+clearance restart 1, 200 graphs gen 9/150  best 2.2198  σ 0.091
+direction+seeding+clearance restart 1, 200 graphs gen 10/150  best 2.2198  σ 0.091
+direction+seeding+clearance restart 1, 200 graphs gen 11/150  best 2.2198  σ 0.090
+direction+seeding+clearance restart 1, 200 graphs gen 12/150  best 2.2198  σ 0.089
+direction+seeding+clearance restart 1, 200 graphs gen 13/150  best 2.2198  σ 0.087
+direction+seeding+clearance restart 1, 200 graphs gen 14/150  best 2.2198  σ 0.083
+direction+seeding+clearance restart 1, 200 graphs gen 15/150  best 2.2198  σ 0.080
+direction+seeding+clearance restart 1, 200 graphs gen 16/150  best 2.2198  σ 0.075
+direction+seeding+clearance restart 1, 200 graphs gen 17/150  best 2.2198  σ 0.074
+direction+seeding+clearance restart 1, 200 graphs gen 18/150  best 2.2198  σ 0.074
+direction+seeding+clearance restart 1, 200 graphs gen 19/150  best 2.1654  σ 0.074
+direction+seeding+clearance restart 1, 200 graphs gen 20/150  best 2.1654  σ 0.071
+direction+seeding+clearance restart 1, 200 graphs gen 21/150  best 2.1654  σ 0.067
+direction+seeding+clearance restart 1, 200 graphs gen 22/150  best 2.1654  σ 0.065
+direction+seeding+clearance restart 1, 200 graphs gen 23/150  best 2.1654  σ 0.061
+direction+seeding+clearance restart 1, 200 graphs gen 24/150  best 2.1654  σ 0.059
+direction+seeding+clearance restart 1, 200 graphs gen 25/150  best 2.1654  σ 0.060
+direction+seeding+clearance restart 1, 200 graphs gen 26/150  best 2.1654  σ 0.059
+direction+seeding+clearance restart 1, 200 graphs gen 27/150  best 2.1654  σ 0.059
+direction+seeding+clearance restart 1, 200 graphs gen 28/150  best 2.1654  σ 0.058
+direction+seeding+clearance restart 1, 200 graphs gen 29/150  best 2.1654  σ 0.057
+direction+seeding+clearance restart 1, 200 graphs gen 30/150  best 2.1654  σ 0.057
+direction+seeding+clearance restart 1, 200 graphs gen 31/150  best 2.1654  σ 0.055
+direction+seeding+clearance restart 1, 200 graphs gen 32/150  best 2.1654  σ 0.054
+direction+seeding+clearance restart 1, 200 graphs gen 33/150  best 2.1654  σ 0.053
+direction+seeding+clearance restart 1, 200 graphs gen 34/150  best 2.1647  σ 0.052
+direction+seeding+clearance restart 1, 400 graphs gen 1/150  best 2.1160  σ 0.047
+direction+seeding+clearance restart 1, 400 graphs gen 2/150  best 2.1092  σ 0.047
+direction+seeding+clearance restart 1, 400 graphs gen 3/150  best 2.1092  σ 0.047
+direction+seeding+clearance restart 1, 400 graphs gen 4/150  best 2.1092  σ 0.046
+direction+seeding+clearance restart 1, 400 graphs gen 5/150  best 2.1092  σ 0.046
+direction+seeding+clearance restart 1, 400 graphs gen 6/150  best 2.1092  σ 0.046
+direction+seeding+clearance restart 1, 400 graphs gen 7/150  best 2.1092  σ 0.045
+direction+seeding+clearance restart 1, 400 graphs gen 8/150  best 2.1092  σ 0.045
+direction+seeding+clearance restart 1, 400 graphs gen 9/150  best 2.1092  σ 0.045
+direction+seeding+clearance restart 1, 400 graphs gen 10/150  best 2.1092  σ 0.044
+direction+seeding+clearance restart 1, 400 graphs gen 11/150  best 2.1092  σ 0.044
+direction+seeding+clearance restart 1, 400 graphs gen 12/150  best 2.1092  σ 0.044
+direction+seeding+clearance restart 1, 400 graphs gen 13/150  best 2.1014  σ 0.045
+direction+seeding+clearance restart 1, 400 graphs gen 14/150  best 2.1014  σ 0.044
+direction+seeding+clearance restart 1, 400 graphs gen 15/150  best 2.1014  σ 0.041
+direction+seeding+clearance restart 1, 400 graphs gen 16/150  best 2.1014  σ 0.039
+direction+seeding+clearance restart 1, 400 graphs gen 17/150  best 2.0957  σ 0.038
+direction+seeding+clearance restart 1, 400 graphs gen 18/150  best 2.0957  σ 0.038
+direction+seeding+clearance restart 1, 400 graphs gen 19/150  best 2.0957  σ 0.037
+direction+seeding+clearance restart 1, 400 graphs gen 20/150  best 2.0835  σ 0.036
+direction+seeding+clearance restart 1, 400 graphs gen 21/150  best 2.0796  σ 0.035
+direction+seeding+clearance restart 1, 400 graphs gen 22/150  best 2.0796  σ 0.035
+direction+seeding+clearance restart 1, 400 graphs gen 23/150  best 2.0796  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 24/150  best 2.0796  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 25/150  best 2.0796  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 26/150  best 2.0657  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 27/150  best 2.0657  σ 0.032
+direction+seeding+clearance restart 1, 400 graphs gen 28/150  best 2.0657  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 29/150  best 2.0561  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 30/150  best 2.0561  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 31/150  best 2.0561  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 32/150  best 2.0561  σ 0.031
+direction+seeding+clearance restart 1, 400 graphs gen 33/150  best 2.0561  σ 0.030
+direction+seeding+clearance restart 1, 400 graphs gen 34/150  best 2.0561  σ 0.031
+direction+seeding+clearance restart 1, 400 graphs gen 35/150  best 2.0561  σ 0.032
+direction+seeding+clearance restart 1, 400 graphs gen 36/150  best 2.0449  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 37/150  best 2.0431  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 38/150  best 2.0431  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 39/150  best 2.0431  σ 0.034
+direction+seeding+clearance restart 1, 400 graphs gen 40/150  best 2.0419  σ 0.033
+direction+seeding+clearance restart 1, 400 graphs gen 41/150  best 2.0419  σ 0.032
+direction+seeding+clearance restart 1, 400 graphs gen 42/150  best 2.0419  σ 0.030
+direction+seeding+clearance restart 1, 400 graphs gen 43/150  best 2.0365  σ 0.028
+direction+seeding+clearance restart 1, 400 graphs gen 44/150  best 2.0352  σ 0.026
+direction+seeding+clearance restart 1, 400 graphs gen 45/150  best 2.0352  σ 0.024
+direction+seeding+clearance restart 1, 400 graphs gen 46/150  best 2.0307  σ 0.023
+direction+seeding+clearance restart 1, 400 graphs gen 47/150  best 2.0286  σ 0.023
+direction+seeding+clearance restart 1, 400 graphs gen 48/150  best 2.0286  σ 0.022
+direction+seeding+clearance restart 1, 400 graphs gen 49/150  best 2.0267  σ 0.021
+direction+seeding+clearance restart 1, 400 graphs gen 50/150  best 2.0264  σ 0.020
+direction+seeding+clearance restart 1, 400 graphs gen 51/150  best 2.0151  σ 0.020
+direction+seeding+clearance restart 1, 400 graphs gen 52/150  best 2.0132  σ 0.020
+direction+seeding+clearance restart 1, 400 graphs gen 53/150  best 2.0132  σ 0.020
+direction+seeding+clearance restart 1, 400 graphs gen 54/150  best 2.0132  σ 0.020
+direction+seeding+clearance restart 1, 400 graphs gen 55/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 56/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 57/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 58/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 59/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 60/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 61/150  best 2.0132  σ 0.019
+direction+seeding+clearance restart 1, 400 graphs gen 62/150  best 2.0132  σ 0.018
+direction+seeding+clearance restart 1, 400 graphs gen 63/150  best 2.0132  σ 0.018
+direction+seeding+clearance restart 1, 400 graphs gen 64/150  best 2.0132  σ 0.018
+direction+seeding+clearance restart 1, 400 graphs gen 65/150  best 2.0132  σ 0.018
+direction+seeding+clearance restart 1, 400 graphs gen 66/150  best 2.0132  σ 0.017
+direction+seeding+clearance restart 2, 200 graphs gen 1/150  best 2.3120  σ 0.112
+direction+seeding+clearance restart 2, 200 graphs gen 2/150  best 2.3120  σ 0.109
+direction+seeding+clearance restart 2, 200 graphs gen 3/150  best 2.2600  σ 0.102
+direction+seeding+clearance restart 2, 200 graphs gen 4/150  best 2.2600  σ 0.098
+direction+seeding+clearance restart 2, 200 graphs gen 5/150  best 2.2600  σ 0.094
+direction+seeding+clearance restart 2, 200 graphs gen 6/150  best 2.2600  σ 0.092
+direction+seeding+clearance restart 2, 200 graphs gen 7/150  best 2.2256  σ 0.088
+direction+seeding+clearance restart 2, 200 graphs gen 8/150  best 2.2256  σ 0.087
+direction+seeding+clearance restart 2, 200 graphs gen 9/150  best 2.2256  σ 0.088
+direction+seeding+clearance restart 2, 200 graphs gen 10/150  best 2.2058  σ 0.086
+direction+seeding+clearance restart 2, 200 graphs gen 11/150  best 2.2058  σ 0.086
+direction+seeding+clearance restart 2, 200 graphs gen 12/150  best 2.2058  σ 0.084
+direction+seeding+clearance restart 2, 200 graphs gen 13/150  best 2.2058  σ 0.080
+direction+seeding+clearance restart 2, 200 graphs gen 14/150  best 2.2058  σ 0.077
+direction+seeding+clearance restart 2, 200 graphs gen 15/150  best 2.2058  σ 0.075
+direction+seeding+clearance restart 2, 200 graphs gen 16/150  best 2.2058  σ 0.071
+direction+seeding+clearance restart 2, 200 graphs gen 17/150  best 2.1950  σ 0.070
+direction+seeding+clearance restart 2, 200 graphs gen 18/150  best 2.1950  σ 0.070
+direction+seeding+clearance restart 2, 200 graphs gen 19/150  best 2.1838  σ 0.069
+direction+seeding+clearance restart 2, 200 graphs gen 20/150  best 2.1838  σ 0.068
+direction+seeding+clearance restart 2, 200 graphs gen 21/150  best 2.1838  σ 0.068
+direction+seeding+clearance restart 2, 200 graphs gen 22/150  best 2.1838  σ 0.069
+direction+seeding+clearance restart 2, 200 graphs gen 23/150  best 2.1838  σ 0.070
+direction+seeding+clearance restart 2, 200 graphs gen 24/150  best 2.1704  σ 0.073
+direction+seeding+clearance restart 2, 200 graphs gen 25/150  best 2.1704  σ 0.074
+direction+seeding+clearance restart 2, 200 graphs gen 26/150  best 2.1704  σ 0.078
+direction+seeding+clearance restart 2, 200 graphs gen 27/150  best 2.1704  σ 0.079
+direction+seeding+clearance restart 2, 200 graphs gen 28/150  best 2.1704  σ 0.077
+direction+seeding+clearance restart 2, 200 graphs gen 29/150  best 2.1704  σ 0.078
+direction+seeding+clearance restart 2, 200 graphs gen 30/150  best 2.1704  σ 0.077
+direction+seeding+clearance restart 2, 200 graphs gen 31/150  best 2.1704  σ 0.075
+direction+seeding+clearance restart 2, 200 graphs gen 32/150  best 2.1704  σ 0.070
+direction+seeding+clearance restart 2, 200 graphs gen 33/150  best 2.1704  σ 0.065
+direction+seeding+clearance restart 2, 200 graphs gen 34/150  best 2.1377  σ 0.063
+direction+seeding+clearance restart 2, 200 graphs gen 35/150  best 2.1377  σ 0.061
+direction+seeding+clearance restart 2, 200 graphs gen 36/150  best 2.1377  σ 0.059
+direction+seeding+clearance restart 2, 200 graphs gen 37/150  best 2.1377  σ 0.059
+direction+seeding+clearance restart 2, 200 graphs gen 38/150  best 2.1377  σ 0.059
+direction+seeding+clearance restart 2, 200 graphs gen 39/150  best 2.1377  σ 0.058
+direction+seeding+clearance restart 2, 200 graphs gen 40/150  best 2.1377  σ 0.057
+direction+seeding+clearance restart 2, 200 graphs gen 41/150  best 2.1377  σ 0.056
+direction+seeding+clearance restart 2, 200 graphs gen 42/150  best 2.1377  σ 0.054
+direction+seeding+clearance restart 2, 200 graphs gen 43/150  best 2.1377  σ 0.052
+direction+seeding+clearance restart 2, 200 graphs gen 44/150  best 2.1377  σ 0.051
+direction+seeding+clearance restart 2, 200 graphs gen 45/150  best 2.1377  σ 0.050
+direction+seeding+clearance restart 2, 200 graphs gen 46/150  best 2.1377  σ 0.050
+direction+seeding+clearance restart 2, 200 graphs gen 47/150  best 2.1377  σ 0.050
+direction+seeding+clearance restart 2, 200 graphs gen 48/150  best 2.1192  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 49/150  best 2.1141  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 50/150  best 2.1141  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 51/150  best 2.1019  σ 0.047
+direction+seeding+clearance restart 2, 200 graphs gen 52/150  best 2.1019  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 53/150  best 2.0925  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 54/150  best 2.0925  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 55/150  best 2.0925  σ 0.049
+direction+seeding+clearance restart 2, 200 graphs gen 56/150  best 2.0925  σ 0.050
+direction+seeding+clearance restart 2, 200 graphs gen 57/150  best 2.0925  σ 0.048
+direction+seeding+clearance restart 2, 200 graphs gen 58/150  best 2.0925  σ 0.046
+direction+seeding+clearance restart 2, 200 graphs gen 59/150  best 2.0925  σ 0.045
+direction+seeding+clearance restart 2, 200 graphs gen 60/150  best 2.0925  σ 0.044
+direction+seeding+clearance restart 2, 200 graphs gen 61/150  best 2.0925  σ 0.043
+direction+seeding+clearance restart 2, 200 graphs gen 62/150  best 2.0925  σ 0.042
+direction+seeding+clearance restart 2, 200 graphs gen 63/150  best 2.0925  σ 0.042
+direction+seeding+clearance restart 2, 200 graphs gen 64/150  best 2.0925  σ 0.041
+direction+seeding+clearance restart 2, 200 graphs gen 65/150  best 2.0909  σ 0.040
+direction+seeding+clearance restart 2, 200 graphs gen 66/150  best 2.0873  σ 0.040
+direction+seeding+clearance restart 2, 200 graphs gen 67/150  best 2.0873  σ 0.040
+direction+seeding+clearance restart 2, 200 graphs gen 68/150  best 2.0873  σ 0.040
+direction+seeding+clearance restart 2, 400 graphs gen 1/150  best 2.0313  σ 0.046
+direction+seeding+clearance restart 2, 400 graphs gen 2/150  best 2.0313  σ 0.045
+direction+seeding+clearance restart 2, 400 graphs gen 3/150  best 2.0313  σ 0.045
+direction+seeding+clearance restart 2, 400 graphs gen 4/150  best 2.0308  σ 0.046
+direction+seeding+clearance restart 2, 400 graphs gen 5/150  best 2.0169  σ 0.046
+direction+seeding+clearance restart 2, 400 graphs gen 6/150  best 2.0169  σ 0.046
+direction+seeding+clearance restart 2, 400 graphs gen 7/150  best 2.0169  σ 0.046
+direction+seeding+clearance restart 2, 400 graphs gen 8/150  best 2.0077  σ 0.044
+direction+seeding+clearance restart 2, 400 graphs gen 9/150  best 1.9976  σ 0.043
+direction+seeding+clearance restart 2, 400 graphs gen 10/150  best 1.9744  σ 0.043
+direction+seeding+clearance restart 2, 400 graphs gen 11/150  best 1.9744  σ 0.043
+direction+seeding+clearance restart 2, 400 graphs gen 12/150  best 1.9744  σ 0.041
+direction+seeding+clearance restart 2, 400 graphs gen 13/150  best 1.9744  σ 0.041
+direction+seeding+clearance restart 2, 400 graphs gen 14/150  best 1.9744  σ 0.041
+direction+seeding+clearance restart 2, 400 graphs gen 15/150  best 1.9744  σ 0.039
+direction+seeding+clearance restart 2, 400 graphs gen 16/150  best 1.9744  σ 0.037
+direction+seeding+clearance restart 2, 400 graphs gen 17/150  best 1.9607  σ 0.037
+direction+seeding+clearance restart 2, 400 graphs gen 18/150  best 1.9607  σ 0.037
+direction+seeding+clearance restart 2, 400 graphs gen 19/150  best 1.9607  σ 0.037
+direction+seeding+clearance restart 2, 400 graphs gen 20/150  best 1.9588  σ 0.036
+direction+seeding+clearance restart 2, 400 graphs gen 21/150  best 1.9550  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 22/150  best 1.9550  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 23/150  best 1.9491  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 24/150  best 1.9491  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 25/150  best 1.9491  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 26/150  best 1.9444  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 27/150  best 1.9444  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 28/150  best 1.9444  σ 0.035
+direction+seeding+clearance restart 2, 400 graphs gen 29/150  best 1.9444  σ 0.034
+direction+seeding+clearance restart 2, 400 graphs gen 30/150  best 1.9444  σ 0.034
+direction+seeding+clearance restart 2, 400 graphs gen 31/150  best 1.9350  σ 0.034
+direction+seeding+clearance restart 2, 400 graphs gen 32/150  best 1.9350  σ 0.033
+direction+seeding+clearance restart 2, 400 graphs gen 33/150  best 1.9191  σ 0.032
+direction+seeding+clearance restart 2, 400 graphs gen 34/150  best 1.9191  σ 0.032
+direction+seeding+clearance restart 2, 400 graphs gen 35/150  best 1.9191  σ 0.031
+direction+seeding+clearance restart 2, 400 graphs gen 36/150  best 1.9191  σ 0.031
+direction+seeding+clearance restart 2, 400 graphs gen 37/150  best 1.9191  σ 0.030
+direction+seeding+clearance restart 2, 400 graphs gen 38/150  best 1.9191  σ 0.028
+direction+seeding+clearance restart 2, 400 graphs gen 39/150  best 1.9191  σ 0.027
+direction+seeding+clearance restart 2, 400 graphs gen 40/150  best 1.9191  σ 0.026
+direction+seeding+clearance restart 2, 400 graphs gen 41/150  best 1.9191  σ 0.026
+direction+seeding+clearance restart 2, 400 graphs gen 42/150  best 1.9191  σ 0.026
+direction+seeding+clearance restart 2, 400 graphs gen 43/150  best 1.9191  σ 0.025
+direction+seeding+clearance restart 2, 400 graphs gen 44/150  best 1.9191  σ 0.026
+direction+seeding+clearance restart 2, 400 graphs gen 45/150  best 1.9191  σ 0.025
+direction+seeding+clearance restart 2, 400 graphs gen 46/150  best 1.9191  σ 0.025
+direction+seeding+clearance restart 2, 400 graphs gen 47/150  best 1.9191  σ 0.026
+direction+seeding+clearance restart 2, 400 graphs gen 48/150  best 1.9191  σ 0.027
+direction+seeding+clearance restart 3, 200 graphs gen 1/150  best 4.4450  σ 0.112
+direction+seeding+clearance restart 3, 200 graphs gen 2/150  best 3.8407  σ 0.113
+direction+seeding+clearance restart 3, 200 graphs gen 3/150  best 3.5216  σ 0.117
+direction+seeding+clearance restart 3, 200 graphs gen 4/150  best 3.5216  σ 0.121
+direction+seeding+clearance restart 3, 200 graphs gen 5/150  best 3.3335  σ 0.124
+direction+seeding+clearance restart 3, 200 graphs gen 6/150  best 3.1320  σ 0.125
+direction+seeding+clearance restart 3, 200 graphs gen 7/150  best 2.9990  σ 0.126
+direction+seeding+clearance restart 3, 200 graphs gen 8/150  best 2.9875  σ 0.127
+direction+seeding+clearance restart 3, 200 graphs gen 9/150  best 2.7962  σ 0.131
+direction+seeding+clearance restart 3, 200 graphs gen 10/150  best 2.7334  σ 0.136
+direction+seeding+clearance restart 3, 200 graphs gen 11/150  best 2.6165  σ 0.142
+direction+seeding+clearance restart 3, 200 graphs gen 12/150  best 2.6165  σ 0.145
+direction+seeding+clearance restart 3, 200 graphs gen 13/150  best 2.6071  σ 0.150
+direction+seeding+clearance restart 3, 200 graphs gen 14/150  best 2.4845  σ 0.154
+direction+seeding+clearance restart 3, 200 graphs gen 15/150  best 2.4819  σ 0.153
+direction+seeding+clearance restart 3, 200 graphs gen 16/150  best 2.4819  σ 0.150
+direction+seeding+clearance restart 3, 200 graphs gen 17/150  best 2.4781  σ 0.142
+direction+seeding+clearance restart 3, 200 graphs gen 18/150  best 2.4781  σ 0.139
+direction+seeding+clearance restart 3, 200 graphs gen 19/150  best 2.4781  σ 0.139
+direction+seeding+clearance restart 3, 200 graphs gen 20/150  best 2.4781  σ 0.138
+direction+seeding+clearance restart 3, 200 graphs gen 21/150  best 2.4781  σ 0.136
+direction+seeding+clearance restart 3, 200 graphs gen 22/150  best 2.4781  σ 0.134
+direction+seeding+clearance restart 3, 200 graphs gen 23/150  best 2.3942  σ 0.129
+direction+seeding+clearance restart 3, 200 graphs gen 24/150  best 2.3942  σ 0.123
+direction+seeding+clearance restart 3, 200 graphs gen 25/150  best 2.3862  σ 0.120
+direction+seeding+clearance restart 3, 200 graphs gen 26/150  best 2.3606  σ 0.117
+direction+seeding+clearance restart 3, 200 graphs gen 27/150  best 2.3606  σ 0.115
+direction+seeding+clearance restart 3, 200 graphs gen 28/150  best 2.3606  σ 0.112
+direction+seeding+clearance restart 3, 200 graphs gen 29/150  best 2.2828  σ 0.107
+direction+seeding+clearance restart 3, 200 graphs gen 30/150  best 2.2828  σ 0.104
+direction+seeding+clearance restart 3, 200 graphs gen 31/150  best 2.2828  σ 0.101
+direction+seeding+clearance restart 3, 200 graphs gen 32/150  best 2.2828  σ 0.100
+direction+seeding+clearance restart 3, 200 graphs gen 33/150  best 2.2470  σ 0.102
+direction+seeding+clearance restart 3, 200 graphs gen 34/150  best 2.2470  σ 0.100
+direction+seeding+clearance restart 3, 200 graphs gen 35/150  best 2.2470  σ 0.099
+direction+seeding+clearance restart 3, 200 graphs gen 36/150  best 2.2470  σ 0.096
+direction+seeding+clearance restart 3, 200 graphs gen 37/150  best 2.2470  σ 0.092
+direction+seeding+clearance restart 3, 200 graphs gen 38/150  best 2.2470  σ 0.089
+direction+seeding+clearance restart 3, 200 graphs gen 39/150  best 2.2470  σ 0.087
+direction+seeding+clearance restart 3, 200 graphs gen 40/150  best 2.2470  σ 0.088
+direction+seeding+clearance restart 3, 200 graphs gen 41/150  best 2.2470  σ 0.090
+direction+seeding+clearance restart 3, 200 graphs gen 42/150  best 2.2470  σ 0.092
+direction+seeding+clearance restart 3, 200 graphs gen 43/150  best 2.2470  σ 0.093
+direction+seeding+clearance restart 3, 200 graphs gen 44/150  best 2.2470  σ 0.092
+direction+seeding+clearance restart 3, 200 graphs gen 45/150  best 2.2470  σ 0.090
+direction+seeding+clearance restart 3, 200 graphs gen 46/150  best 2.2470  σ 0.090
+direction+seeding+clearance restart 3, 200 graphs gen 47/150  best 2.2470  σ 0.088
+direction+seeding+clearance restart 3, 200 graphs gen 48/150  best 2.2470  σ 0.087
+direction+seeding+clearance restart 3, 400 graphs gen 1/150  best 2.2172  σ 0.046
+direction+seeding+clearance restart 3, 400 graphs gen 2/150  best 2.2040  σ 0.043
+direction+seeding+clearance restart 3, 400 graphs gen 3/150  best 2.1897  σ 0.043
+direction+seeding+clearance restart 3, 400 graphs gen 4/150  best 2.1897  σ 0.041
+direction+seeding+clearance restart 3, 400 graphs gen 5/150  best 2.1801  σ 0.040
+direction+seeding+clearance restart 3, 400 graphs gen 6/150  best 2.1742  σ 0.040
+direction+seeding+clearance restart 3, 400 graphs gen 7/150  best 2.1649  σ 0.040
+direction+seeding+clearance restart 3, 400 graphs gen 8/150  best 2.1649  σ 0.040
+direction+seeding+clearance restart 3, 400 graphs gen 9/150  best 2.1649  σ 0.038
+direction+seeding+clearance restart 3, 400 graphs gen 10/150  best 2.1649  σ 0.038
+direction+seeding+clearance restart 3, 400 graphs gen 11/150  best 2.1649  σ 0.037
+direction+seeding+clearance restart 3, 400 graphs gen 12/150  best 2.1553  σ 0.036
+direction+seeding+clearance restart 3, 400 graphs gen 13/150  best 2.1553  σ 0.036
+direction+seeding+clearance restart 3, 400 graphs gen 14/150  best 2.1553  σ 0.036
+direction+seeding+clearance restart 3, 400 graphs gen 15/150  best 2.1553  σ 0.037
+direction+seeding+clearance restart 3, 400 graphs gen 16/150  best 2.1553  σ 0.037
+direction+seeding+clearance restart 3, 400 graphs gen 17/150  best 2.1553  σ 0.037
+direction+seeding+clearance restart 3, 400 graphs gen 18/150  best 2.1553  σ 0.036
+direction+seeding+clearance restart 3, 400 graphs gen 19/150  best 2.1553  σ 0.035
+direction+seeding+clearance restart 3, 400 graphs gen 20/150  best 2.1553  σ 0.034
+direction+seeding+clearance restart 3, 400 graphs gen 21/150  best 2.1553  σ 0.033
+direction+seeding+clearance restart 3, 400 graphs gen 22/150  best 2.1553  σ 0.031

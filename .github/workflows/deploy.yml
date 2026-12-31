@@ -1,0 +1,53 @@
+# Builds Guzi and publishes it to GitHub Pages, where it is served below the
+# sub-path /guzi of the organization's page shanzhu-lab.github.io, which carries the custom
+# domain shanzhu.de, so the site lives at https://shanzhu.de/guzi.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time, and let a running one finish rather than cancelling it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
+  build:
+    needs: checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/configure-pages@v6
+
+      - uses: shanzhu-lab/.github/actions/setup@2fc3fbbf5ab2ee4fe3cf5013e9d69977e11ee5c6
+
+      - run: nix develop -c npm ci
+
+      - run: nix develop -c npm run build
+        env:
+          BASE_PATH: /guzi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

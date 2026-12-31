@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<!-- viewport-fit=cover: installed on iOS the page owns the whole screen, notch and
+		     home indicator included, and keeps clear of them with the safe-area insets. -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="text-scale" content="scale" />
+		<meta name="color-scheme" content="light dark" />
+		<!-- The browser's own chrome in the colour of the page (--bg). The toggle overwrites
+		     both of these when the user picks a side against the system. -->
+		<meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#0d1016" media="(prefers-color-scheme: dark)" />
+		<!-- Older iOS reads the standalone display mode from here, not from the manifest. -->
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-title" content="Guzi" />
+		<!-- In the static head, not <svelte:head>: with SSR off that would only add them once the
+		     app has booted, and Safari would meanwhile take shanzhu.de's own /favicon.ico. -->
+		<link rel="icon" type="image/png" sizes="192x192" href="%sveltekit.assets%/icons/icon-192.png" />
+		<!-- What Safari's share sheet needs to put Guzi on the home screen. The manifest keeps its
+		     own URLs relative, so `start_url` and `scope` come out as /guzi/ wherever it is served. -->
+		<link rel="manifest" href="%sveltekit.assets%/manifest.webmanifest" />
+		<link rel="apple-touch-icon" href="%sveltekit.assets%/icons/icon-180.png" />
+		<script>
+			// apply a stored theme choice before first paint
+			try {
+				// The origin is shared with the rest of shanzhu.de, so the key is Guzi's own.
+				let theme = localStorage.getItem('guzi:theme');
+				if (theme !== 'light' && theme !== 'dark') {
+					// carry over the choice made back when the key was still bare
+					const bare = localStorage.getItem('theme');
+					if (bare === 'light' || bare === 'dark') localStorage.setItem('guzi:theme', (theme = bare));
+				}
+				if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+			} catch {}
+		</script>
+		<style>
+			/* The page's colour before any stylesheet, so nothing ever flashes white in the dark. */
+			html {
+				background: #faf6ef;
+			}
+			@media (prefers-color-scheme: dark) {
+				html:not([data-theme='light']) {
+					background: #0d1016;
+				}
+			}
+			html[data-theme='dark'] {
+				background: #0d1016;
+			}
+			/* The launch splash: the header bar once more, in static HTML, so something paints the
+			   moment the shell arrives — on a phone that is seconds before the app has booted and
+			   drawn the real one in its place (the layout removes this one when it mounts). The
+			   stylesheets in the head block rendering, so the app's variables are set by first
+			   paint; the fallbacks are the light theme's values for when a stylesheet goes missing. */
+			#boot > div {
+				max-width: var(--page, 72rem);
+				margin: 0 auto;
+				min-height: 2.4rem; /* the search field's height, so the real bar lands without a jump */
+				padding: calc(0.6rem + env(safe-area-inset-top)) calc(var(--gutter, 1rem) + env(safe-area-inset-right)) 0.6rem
+					calc(var(--gutter, 1rem) + env(safe-area-inset-left));
+				border-bottom: 1px solid var(--line, #e4dccf);
+				display: flex;
+				align-items: center;
+				gap: 0.6rem;
+			}
+			#boot .seal {
+				background: var(--accent, #b3261e);
+				color: var(--surface, #fffdf8);
+				border-radius: 6px;
+				font-size: var(--text-lg, 1.15rem);
+				font-weight: 700;
+				line-height: 1;
+				padding: 0.25em 0.35em 0.42em;
+				white-space: nowrap;
+			}
+			#boot .name {
+				font-family: var(--font-prose, Georgia, serif);
+				font-size: var(--text-xl, 1.3rem);
+				font-weight: 600;
+				letter-spacing: 0.01em;
+			}
+			#boot p {
+				margin: 3rem 0 0;
+				text-align: center;
+				color: var(--muted, #6b625a);
+			}
+			@media (prefers-reduced-motion: no-preference) {
+				#boot p {
+					animation: boot-pulse 1.2s ease-in-out infinite alternate;
+				}
+				@keyframes boot-pulse {
+					from {
+						opacity: 1;
+					}
+					to {
+						opacity: 0.35;
+					}
+				}
+			}
+		</style>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div id="boot" aria-hidden="true">
+			<div>
+				<span class="seal" lang="zh-Hans">顾字</span>
+				<span class="name">Guzi</span>
+			</div>
+			<p>Lädt …</p>
+		</div>
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

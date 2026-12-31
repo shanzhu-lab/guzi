@@ -1,0 +1,7 @@
+params                       objective 5.8545  J 4.5381  ladder 0.296  over 0.062  (≤12: 8.6 %)  crossings 0.400  parallel 40 %  ms 2.06
+seeding                      objective 4.7967  J 3.5806  ladder 0.109  over 0.062  (≤12: 8.1 %)  crossings 0.331  parallel 68 %  ms 1.86
+ladder                       objective 4.9352  J 3.5916  ladder 0.052  over 0.082  (≤12: 8.7 %)  crossings 0.361  parallel 100 %  ms 2.07
+direction                    objective 5.0855  J 3.3633  ladder 0.026  over 0.093  (≤12: 10.6 %)  crossings 0.334  parallel 100 %  ms 1.77  direction 0.002
+direction+seeding            objective 4.7438  J 3.6141  ladder 0.120  over 0.068  (≤12: 7.6 %)  crossings 0.333  parallel 90 %  ms 1.88  direction 0.019
+direction+seeding+clearance  objective 2.2977  J 2.2977  ladder 0.027  over 0.020  (≤12: 0.9 %)  crossings 0.294  parallel 94 %  ms 1.48  direction 0.009
+With `direction` on, J and the objective hold a term the others lack: hold those variants against the rest by the measures and the contact sheet.

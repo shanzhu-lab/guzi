@@ -1,0 +1,15 @@
+{
+	// The scripts beside this file run in Node, which strips their types: this is for `npm run check:scripts` only.
+	"compilerOptions": {
+		"noEmit": true,
+		"strict": true,
+		"target": "esnext",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"erasableSyntaxOnly": true,
+		"verbatimModuleSyntax": true,
+		"skipLibCheck": true,
+		"types": ["node"]
+	},
+	"include": ["*.ts"]
+}

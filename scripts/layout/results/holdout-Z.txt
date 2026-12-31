@@ -1,0 +1,15 @@
+DEFAULT                              search           J 4.1148  objective 8.3231  over ≤12 23.0 %  parallel 41 %  ms reckoned 1.78 / p99 32.5
+DEFAULT                              holdout          J 3.4393  objective 8.2465  over ≤12 26.0 %  parallel 46 %  ms reckoned 1.29 / p99 10.9
+DEFAULT                              all, nine steps  J 3.5645  objective 8.3102  over ≤12 25.7 %  parallel 43 %  ms reckoned 1.61 / p99 15.9
+Z-direction+seeding+clearance-r1     search           J 2.0037  objective 2.0037  over ≤12 1.6 %  parallel 98 %  ms reckoned 2.07 / p99 44.8
+Z-direction+seeding+clearance-r1     holdout          J 1.6590  objective 1.7144  over ≤12 2.3 %  parallel 97 %  ms reckoned 1.49 / p99 13.8
+Z-direction+seeding+clearance-r1     all, nine steps  J 1.7306  objective 1.7860  over ≤12 2.3 %  parallel 98 %  ms reckoned 1.83 / p99 19.7
+Z-direction+seeding+clearance-r2     search           J 1.9094  objective 1.9094  over ≤12 1.6 %  parallel 94 %  ms reckoned 2.58 / p99 55.5
+Z-direction+seeding+clearance-r2     holdout          J 1.5945  objective 1.6232  over ≤12 2.1 %  parallel 90 %  ms reckoned 1.86 / p99 17.1
+Z-direction+seeding+clearance-r2     all, nine steps  J 1.6618  objective 1.7263  over ≤12 2.3 %  parallel 92 %  ms reckoned 2.27 / p99 24.5
+Z-direction+seeding+clearance-r3     search           J 2.1379  objective 2.1379  over ≤12 1.7 %  parallel 98 %  ms reckoned 1.98 / p99 43.7
+Z-direction+seeding+clearance-r3     holdout          J 1.8102  objective 1.8192  over ≤12 2.0 %  parallel 99 %  ms reckoned 1.43 / p99 13.3
+Z-direction+seeding+clearance-r3     all, nine steps  J 1.8964  objective 1.8971  over ≤12 2.0 %  parallel 99 %  ms reckoned 1.74 / p99 19.0
+ZEICHEN                              search           J 1.9222  objective 1.9222  over ≤12 1.6 %  parallel 94 %  ms reckoned 2.58 / p99 55.5
+ZEICHEN                              holdout          J 1.5989  objective 1.6098  over ≤12 2.1 %  parallel 90 %  ms reckoned 1.86 / p99 17.1
+ZEICHEN                              all, nine steps  J 1.6638  objective 1.6919  over ≤12 2.1 %  parallel 92 %  ms reckoned 2.27 / p99 24.5

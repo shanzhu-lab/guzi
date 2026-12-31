@@ -1,0 +1,12 @@
+# Generated, fetched or built: Prettier has no business there
+build/
+.svelte-kit/
+scripts/layout/out/
+scripts/layout/results/
+static/
+data/
+anki/
+.venv/
+package-lock.json
+.delta/
+.claude/

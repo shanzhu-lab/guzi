@@ -1,0 +1,22 @@
+# The checks a commit has to pass, run by prek (https://prek.j178.dev) before every commit, and
+# by CI on every push. Install the hook once with `uv run prek install`; run everything by hand
+# with `uv run prek run --all-files`.
+#
+# Every hook is the project's own tool, at the version npm and uv have locked: run `npm ci` and
+# `uv sync` first.
+#:schema https://www.schemastore.org/prek.json
+
+[[repos]]
+repo = "local"
+hooks = [
+	# Prettier reformats what it is handed, so a commit that fails here can be retried as it is.
+	# It skips what .prettierignore lists, even when handed it.
+	{ id = "prettier", name = "prettier", language = "system", entry = "npx prettier --write --ignore-unknown", types = ["text"] },
+	{ id = "eslint", name = "eslint", language = "system", entry = "npx eslint --no-warn-ignored", files = '\.(ts|js|svelte)$' },
+	# The type checks take the whole project, not the files of the commit.
+	{ id = "svelte-check", name = "svelte-check", language = "system", entry = "npm run check", pass_filenames = false, files = '\.(ts|svelte)$' },
+	{ id = "check-layout", name = "tsc (layout harness)", language = "system", entry = "npm run check:layout", pass_filenames = false, files = '\.ts$' },
+	{ id = "check-scripts", name = "tsc (scripts)", language = "system", entry = "npm run check:scripts", pass_filenames = false, files = '^scripts/.*\.ts$' },
+	{ id = "ruff", name = "ruff", language = "system", entry = "uv run ruff check", types = ["python"] },
+	{ id = "ty", name = "ty", language = "system", entry = "uv run ty check", pass_filenames = false, types = ["python"] },
+]

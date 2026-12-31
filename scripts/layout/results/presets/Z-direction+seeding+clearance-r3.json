@@ -1,0 +1,99 @@
+{
+	"params": {
+		"springs": [
+			{
+				"distance": 73.07350314138289,
+				"strength": 0.1957906688263251
+			},
+			{
+				"distance": 81.58915131921837,
+				"strength": 0.1543991483905071
+			},
+			{
+				"distance": 102.22719792548257,
+				"strength": 0.10401682568294951
+			},
+			{
+				"distance": 183.1582004851636,
+				"strength": 0.0650435009109478
+			},
+			{
+				"distance": 234.73597368657317,
+				"strength": 0.040242836212255384
+			}
+		],
+		"leg": {
+			"distance": 180,
+			"strength": null
+		},
+		"hub": 0.5246454838708378,
+		"charge": {
+			"strength": -183.1302963330202,
+			"distanceMax": 912.1195571826083
+		},
+		"collide": 24.10009187281114,
+		"centre": {
+			"x": 0.027007406293991697,
+			"y": 0.06403919742246286,
+			"aspect": 0.6538515796012816
+		},
+		"ring": {
+			"strength": 0.04383661863669775,
+			"room": 70.81784066434489,
+			"least": 162.5343510296256,
+			"stretch": 0,
+			"flatten": 0.6
+		},
+		"fan": {
+			"radius": 90,
+			"angle": 1.5
+		},
+		"ticks": 313,
+		"heat": {
+			"first": 0.6951903081674214,
+			"later": 0.5,
+			"prune": 1
+		},
+		"ladder": 0,
+		"direction": 1.5,
+		"clearance": {
+			"strength": 2.3414650499424297,
+			"margin": 19.159319348200757,
+			"from": 32
+		},
+		"seedLadders": true
+	},
+	"objective": 2.1553473502547305,
+	"J": 2.1553473502547305,
+	"run": "refine direction+seeding+clearance, restart 3, 1402 evaluations on 400 graphs",
+	"described": {
+		"collide": 24.1,
+		"d1/collision": 1.516,
+		"s1": 0.196,
+		"δ2": 0.117,
+		"ρ2": 0.789,
+		"δ3": 0.253,
+		"ρ3": 0.674,
+		"δ4": 0.792,
+		"ρ4": 0.625,
+		"δ5": 0.282,
+		"ρ5": 0.619,
+		"hub": 0.525,
+		"charge": 183.13,
+		"distanceMax": 912.12,
+		"centre.x": 0.027,
+		"centre.y": 0.064,
+		"centre.aspect": 0.654,
+		"ring.strength": 0.044,
+		"ring.room": 70.818,
+		"ring.least": 162.534,
+		"ring.stretch": 0,
+		"ring.flatten": 0.6,
+		"ticks": 313,
+		"heat.first": 0.695,
+		"direction": 1.5,
+		"clearance": 2.341,
+		"clearance.margin": 19.159,
+		"clearance.from": 0.102
+	}
+}
