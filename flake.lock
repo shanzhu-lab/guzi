@@ -11,11 +11,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798545651,
-        "narHash": "sha256-ym3hbs4OV7cu16XdWsW48kBV88E1RGUHbdNCtwdm1kY=",
+        "lastModified": 1798710853,
+        "narHash": "sha256-srkSrqIsiH+vF7pVpIwebJmDz50xEsOqOPF9kAyj7X8=",
         "owner": "shanzhu-lab",
         "repo": "chars-guder",
-        "rev": "6da2c3908b3a5777974583a0d91fd8b6fc08100c",
+        "rev": "baee4f5f56107ae5198f751c5364471d037e9750",
         "type": "github"
       },
       "original": {
