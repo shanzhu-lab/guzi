@@ -261,20 +261,34 @@
 	);
 	const longs = $derived([...(long ? [long] : []), ...longer]);
 
-	// What a glyph first meant stands under what it means today, on a line of its own, once where
-	// the readings share it (将's „nehmen“): 向's „Richtung, …“, then „ursprünglich „Schall, Echo““,
-	// 加's „ursprünglich auch“, 富's „wohl ursprünglich“, 反's „ursprünglich evtl.“, 谅's „einst“.
-	// Guder's ? after it doubts the sense, so it stands after the quotes: 类's „Reissorten“?.
-	const FIRST = /; (ursprünglich(?: wohl| auch| evtl\.)?|wohl ursprünglich|einst): (.+?)(\?)?$/;
-	const senses = $derived(c.readings.map((r) => ({ pinyin: r.pinyin, gloss: (r.gloss ?? '').replace(FIRST, '') })));
-	const firstSenses = $derived.by(() => {
-		const found = c.readings.flatMap((r) => {
-			const m = r.gloss?.match(FIRST);
-			return m ? [{ pinyin: r.pinyin, label: m[1], sense: m[2], doubt: m[3] ?? '' }] : [];
+	/** What a glyph first meant, at the end of its gloss: 混's „; ursprünglich wohl: Flutwelle“. */
+	const FIRST = /; (ursprünglich(?: wohl| auch| evtl\.)?|wohl ursprünglich|einst): (.+)$/;
+
+	/** The row of a first sense, a hedge going with the sense: „urspr.“ and „wohl Flutwelle“. */
+	function firstRow(first: string) {
+		const [, label, sense] = first.match(FIRST)!;
+		const hedge = label.match(/wohl|auch|evtl\./)?.[0];
+		return { pinyin: [], label: label === 'einst' ? label : 'urspr.', gloss: hedge ? `${hedge} ${sense}` : sense };
+	}
+
+	/**
+	 * The rows of the readings, each its pinyin or a label, and its gloss. Readings with the same
+	 * gloss share a row (给's gěi / jǐ). A first sense has a row of its own, once, under the last
+	 * reading that has it.
+	 */
+	const rows = $derived.by(() => {
+		const senses = c.readings.map(({ pinyin, gloss }) => ({
+			pinyin,
+			gloss: (gloss ?? '').replace(FIRST, ''),
+			first: gloss?.match(FIRST)?.[0] ?? null
+		}));
+		return [...new Set(senses.map((s) => s.gloss))].flatMap((gloss) => {
+			const shared = senses.filter((s) => s.gloss === gloss);
+			const firsts = [...new Set(shared.map((s) => s.first))]
+				.filter((f) => f !== null)
+				.filter((f) => senses.findLast((s) => s.first === f)!.gloss === gloss);
+			return [{ pinyin: shared.map((s) => s.pinyin), label: '', gloss }, ...firsts.map(firstRow)];
 		});
-		// under its own reading only where they differ
-		const one = found.every((f) => f.sense === found[0].sense);
-		return one ? found.slice(0, 1).map((f) => ({ ...f, pinyin: '' })) : found;
 	});
 
 	// The part under the pointer, on its pill or in either glyph: its pill deepens, and the others'
@@ -534,16 +548,12 @@
 				</p>
 				{#if c.readings.length}
 					<dl class="readings">
-						{#each senses as r (r.pinyin)}
+						{#each rows as { pinyin, label, gloss } (label + gloss)}
 							<div>
-								<dt>{r.pinyin}</dt>
-								<dd>{r.gloss}</dd>
-							</div>
-						{/each}
-						{#each firstSenses as first (first.pinyin + first.sense)}
-							<div class="first">
-								<dt>{first.pinyin}</dt>
-								<dd><span class="label">{first.label}</span> „{first.sense}“{first.doubt}</dd>
+								<dt>
+									{#each pinyin as p, i (p)}{i ? '\u00a0/ ' : ''}<span class="pinyin">{p}</span>{/each}{label}
+								</dt>
+								<dd>{gloss}</dd>
 							</div>
 						{/each}
 					</dl>
@@ -843,29 +853,26 @@
 		float: right;
 		margin-left: 1rem;
 	}
-	/* one grid for all readings, so the column is as wide as the longest pinyin — no wider */
 	.readings {
 		margin: 0;
 		display: grid;
-		grid-template-columns: auto minmax(0, 1fr);
+		grid-template-columns: fit-content(45%) minmax(0, 1fr);
 		gap: 0.35rem 1rem;
 		align-items: baseline;
+		align-content: start;
 	}
 	.readings div {
 		display: contents;
 	}
 	dt {
 		font-size: var(--text-xl);
+		color: var(--muted);
+	}
+	dt .pinyin {
 		color: var(--accent);
 	}
 	dd {
 		margin: 0;
-	}
-	.first dd {
-		color: var(--muted);
-	}
-	.first .label {
-		font-size: var(--text-sm);
 	}
 
 	.components {
